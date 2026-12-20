@@ -7,6 +7,6 @@ jobs:
   demo:
     runs-on: ubuntu-latest
     container:
-      image: cypress/browsers:node-16.18.1-chrome-107.0.5304.121-1-ff-107.0-edge-100.0.1185.29-1
+      image: cypress/browsers:node-26.15.1-chrome-159.0.8154.112-1-ff-162.0.1-edge-159.0.4402.70-1
     steps:
       - run: echo "Hello, world!"
